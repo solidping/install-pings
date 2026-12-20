@@ -3,7 +3,7 @@
 A small server that receives anonymous usage pings from self-hosted software and
 answers two questions: how many installs exist, and what do they use.
 
-It was written for [SolidPing](https://github.com/fclairamb/solidping), which
+It was written for [SolidPing](https://github.com/solidping/solidping), which
 sends one ping a day to `usage.solidping.io`. It is not specific to SolidPing:
 each product is a `project` in the URL.
 

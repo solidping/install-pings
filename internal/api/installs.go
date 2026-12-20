@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/fclairamb/install-pings/internal/store"
+	"github.com/solidping/install-pings/internal/store"
 )
 
 const (
