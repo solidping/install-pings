@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fclairamb/install-pings/internal/store"
+	"github.com/solidping/install-pings/internal/store"
 )
 
 // Error codes of the API.

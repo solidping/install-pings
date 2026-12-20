@@ -14,9 +14,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/fclairamb/install-pings/internal/api"
-	"github.com/fclairamb/install-pings/internal/config"
-	"github.com/fclairamb/install-pings/internal/store"
+	"github.com/solidping/install-pings/internal/api"
+	"github.com/solidping/install-pings/internal/config"
+	"github.com/solidping/install-pings/internal/store"
 )
 
 func main() {

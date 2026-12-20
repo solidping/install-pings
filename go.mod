@@ -1,4 +1,4 @@
-module github.com/fclairamb/install-pings
+module github.com/solidping/install-pings
 
 go 1.27.4
 
